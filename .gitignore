@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+PLAN.md 
+progress.md
+*.pdf
+# Database
+*.db
+*.sqlite3
+
+# Agent Identity
+agent/agent_id.txt
+
+# Logs
+*.log
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Docker
+.docker_data/
