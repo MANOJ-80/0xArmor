@@ -104,9 +104,21 @@ sequenceDiagram
 
 4. **Add a Second Node (Optional)**
    To test multi-node capabilities:
+
+   ````bash
    ```bash
    docker compose up -d agent-2
+   ````
+
+5. **Production Setup (Adding Remote Nodes)**
+   To connect a real remote server to your 0xArmor backend:
+
+   ```bash
+   # Run this on your target Ubuntu server
+   curl -sL https://raw.githubusercontent.com/MANOJ-80/0xArmor/main/agent/install.sh | sudo bash -s -- "http://YOUR_BACKEND_IP:8000"
    ```
+
+   _(Replace `YOUR_BACKEND_IP` with the public IP/Domain of your backend server)_
 
 ---
 
